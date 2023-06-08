@@ -7,5 +7,9 @@ Hier ein paar Bilder von den Dreheinheiten eingebaut im Aquarium:
 ![PXL_20230604_175300415](https://github.com/NicoIsbarn/Dreheinheit/assets/61889543/a3d151e6-1662-4256-a847-8e6db1b35503)
 
 
-Und hier noch ein Bild von der Website von welcher man die Dreheinheiten aus steuert. 
+Und hier noch ein Bild von der Website von welcher man die Dreheinheiten aus steuert. (Wenn man die Grafik in einem neuen Fenster öffnet, ist es Größer und man erkennt mehr.)
 ![FlowControlUI](https://github.com/NicoIsbarn/Dreheinheit/assets/61889543/9e42e4a7-835c-41a4-9452-f1b8414a8043)
+
+
+
+Man kann die Geschwindigkeit von 0-100%, den Winkel von 0-180° und ein Zufallsmuster einstellen, als auch die Dreheinheiten manuell steuern. Stellt man die Dreheinheiten auf manuelle Steuerung, stellt sich der Winkel der Einheit auf den in der Website gewählten Mindestwinkel. Das Zufallsmuster Multipliziert die vom Motor angestrebte Bewegung um einen zufällig generierten Faktor zwischen 1.0-2.0.
