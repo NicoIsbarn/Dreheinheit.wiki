@@ -1,4 +1,4 @@
-Hier das Gehäuse der Steuerung mit 4 Anschlüssen für die einzelnen Dreheinheiten, einmal als Computerdarstellung und einmal Gedruckt:
+Hier das Gehäuse der Steuerung mit 4 Anschlüssen für die einzelnen Dreheinheiten, einmal als Computerdarstellung und einmal als 3D-Druck:
 ![DreheinheitControllerGehäuse v13](https://github.com/NicoIsbarn/Dreheinheit/assets/61889543/9bc23830-bf96-4610-a24d-a4a0ce2d857e)
 ![PXL_20230604_175321902](https://github.com/NicoIsbarn/Dreheinheit/assets/61889543/ade201a1-2c80-4d8f-a604-d2474bf2e88b)
 
