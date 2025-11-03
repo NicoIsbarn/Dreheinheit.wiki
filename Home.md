@@ -13,3 +13,9 @@ Und hier noch ein Bild von der Website von welcher man die Dreheinheiten aus ste
 
 
 Man kann die Geschwindigkeit von 0-100%, den Winkel von 0-180° und ein Zufallsmuster einstellen, als auch die Dreheinheiten manuell steuern. Stellt man die Dreheinheiten auf manuelle Steuerung, stellt sich der Winkel der Einheit auf den in der Website gewählten Mindestwinkel. Das Zufallsmuster Multipliziert die vom Motor angestrebte Bewegung um einen zufällig generierten Faktor zwischen 1.0-2.0.
+
+
+
+
+
+3D-Files: https://drive.google.com/file/d/1cqaMVZfzbeZsEeA6BggquZAyAX10W3D0/view?usp=sharing
